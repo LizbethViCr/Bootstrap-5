@@ -1,0 +1,112 @@
+/* === Estilos personalizados para el Portafolio === */
+
+/* Fuente general */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdfdfd; /* Fondo claro */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #a7ffeb, #f8bbd0, #bbdefb); /* Verde, rosa y azul pastel */
+}
+.navbar-brand {
+  color: #004d40 !important;
+  font-weight: bold;
+}
+.navbar-nav .nav-link {
+  color: #1a237e !important;
+  font-weight: 500;
+}
+.navbar-nav .nav-link:hover {
+  color: #d81b60 !important;
+}
+
+/* Perfil principal */
+#perfil {
+  background: linear-gradient(135deg, #bbdefb, #f8bbd0, #a7ffeb);
+}
+#perfil h1 {
+  color: #1a237e;
+}
+#perfil p {
+  color: #004d40;
+}
+#perfil .btn {
+  background-color: #1a237e;
+  border: none;
+}
+#perfil .btn:hover {
+  background-color: #3949ab;
+}
+
+/* Cards de proyectos */
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+.card-title {
+  color: #d81b60;
+  font-weight: bold;
+}
+.btn-outline-primary {
+  border-color: #1a237e;
+  color: #1a237e;
+}
+.btn-outline-primary:hover {
+  background-color: #1a237e;
+  color: #fff;
+}
+
+/* Habilidades */
+.progress {
+  height: 25px;
+  border-radius: 12px;
+  background-color: #fce4ec;
+}
+.progress-bar {
+  font-weight: bold;
+  color: #fff;
+}
+.bg-success { background-color: #81c784 !important; } /* Verde pastel */
+.bg-info { background-color: #64b5f6 !important; }   /* Azul pastel */
+.bg-warning { background-color: #f48fb1 !important; } /* Rosa pastel */
+
+/* Formulario de contacto */
+form .btn-primary {
+  background-color: #64b5f6;
+  border: none;
+}
+form .btn-primary:hover {
+  background-color: #1a237e;
+}
+form .btn-secondary {
+  background-color: #81c784;
+  border: none;
+}
+form .btn-secondary:hover {
+  background-color: #388e3c;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #64b5f6, #f8bbd0, #81c784);
+}
+footer p {
+  margin: 0;
+  font-weight: 500;
+}
+footer a {
+  text-decoration: none;
+  font-weight: 500;
+}
+footer a:hover {
+  text-decoration: underline;
+}
